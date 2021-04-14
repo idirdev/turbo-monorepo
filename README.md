@@ -55,3 +55,32 @@ npm run typecheck
 ## License
 
 MIT
+
+---
+
+## 🇫🇷 Français
+
+Template de monorepo Turborepo avec packages partagés, une application web React et une API Express.
+
+### Contenu
+
+**Applications**
+
+| App              | Description                   | Port |
+|------------------|-------------------------------|------|
+| `apps/web`       | Application web React         | 3000 |
+| `apps/api`       | API REST Express              | 4000 |
+
+**Packages**
+
+| Package              | Description                              |
+|----------------------|------------------------------------------|
+| `packages/ui`        | Bibliothèque de composants React partagée (Button, Card) |
+| `packages/config`    | Configurations ESLint + TypeScript partagées |
+
+### Démarrage rapide
+
+```bash
+npm install
+npm run dev
+```
