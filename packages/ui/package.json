@@ -2,6 +2,7 @@
   "name": "@idirdev/ui",
   "version": "1.0.0",
   "private": true,
+  "type": "module",
   "description": "Shared React UI component library",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
